@@ -34,11 +34,15 @@ div:hover {
     transform: translate(50px, 20px);
 }
 
-div1 {
+.div1 {
+    height: 20px;
+    width: 100%;
     background: linear-gradient(to right, red, yellow);
 }
 
-div2 {
+.div2 {
+    height: 20px;
+    width: 100%;
     background: radial-gradient(circle, blue, white);
 }
 
