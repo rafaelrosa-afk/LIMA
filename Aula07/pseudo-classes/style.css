@@ -8,7 +8,7 @@ input:focus {
 }
 
 p:first-child {
-    font-wight: bold;
+    font-weight: bold;
 }
 li:last-child {
     font-style: rgb(111, 255, 0);
@@ -24,7 +24,7 @@ tr:nth-child(odd) {/*linhas ímpares*/
 
 table {
     border-collapse: collapse;
-    with:50%;
+    width:50%;
 }
 
 td, th {
